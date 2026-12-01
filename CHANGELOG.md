@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.15](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.14...comfyui-touch-shim-v0.1.15) (2026-11-30)
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#46](https://github.com/laurigates/comfyui-touch-shim/issues/46)) ([5401e96](https://github.com/laurigates/comfyui-touch-shim/commit/5401e9630991d5b1e3e1fe4df11f6ee1b5299016))
+
 ## [0.1.14](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.13...comfyui-touch-shim-v0.1.14) (2026-11-26)
 
 
