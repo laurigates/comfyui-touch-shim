@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.16](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.15...comfyui-touch-shim-v0.1.16) (2026-12-05)
+
+
+### Miscellaneous
+
+* **deps:** lock file maintenance ([#48](https://github.com/laurigates/comfyui-touch-shim/issues/48)) ([10c2688](https://github.com/laurigates/comfyui-touch-shim/commit/10c2688c0e4dfff85cccb4aea9701673715a28c0))
+
 ## [0.1.15](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.14...comfyui-touch-shim-v0.1.15) (2026-11-30)
 
 
