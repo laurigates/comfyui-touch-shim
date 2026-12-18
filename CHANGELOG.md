@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.18](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.17...comfyui-touch-shim-v0.1.18) (2026-12-18)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#54](https://github.com/laurigates/comfyui-touch-shim/issues/54)) ([9ae0590](https://github.com/laurigates/comfyui-touch-shim/commit/9ae0590b4ecc18fdfc17668028da8ece255073e6))
+* **deps:** update dependency filelock to v4.3.0 [security] ([#50](https://github.com/laurigates/comfyui-touch-shim/issues/50)) ([6c8514c](https://github.com/laurigates/comfyui-touch-shim/commit/6c8514c75ccb2598a23da11e929c6c9e1f27f1af))
+
 ## [0.1.17](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.16...comfyui-touch-shim-v0.1.17) (2026-12-09)
 
 
