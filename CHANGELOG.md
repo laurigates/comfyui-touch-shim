@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.20](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.19...comfyui-touch-shim-v0.1.20) (2026-12-24)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#38](https://github.com/laurigates/comfyui-touch-shim/issues/38)) ([4004669](https://github.com/laurigates/comfyui-touch-shim/commit/4004669f906d7d7f29a3445bd4dcba171de7520f))
+* keep the frontend dependency unpinned and sync registry-health ([#60](https://github.com/laurigates/comfyui-touch-shim/issues/60)) ([45d2780](https://github.com/laurigates/comfyui-touch-shim/commit/45d27806dc82d7f76c1fcaa7682c18e1ec39eda8))
+
 ## [0.1.19](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.18...comfyui-touch-shim-v0.1.19) (2026-12-23)
 
 
