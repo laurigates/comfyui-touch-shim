@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.19](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.18...comfyui-touch-shim-v0.1.19) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update dependency filelock to v4.3.0 [security] ([#57](https://github.com/laurigates/comfyui-touch-shim/issues/57)) ([0228967](https://github.com/laurigates/comfyui-touch-shim/commit/02289679ed3010ff9cf0fe9b7943a889b1d0f3ca))
+
 ## [0.1.18](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.17...comfyui-touch-shim-v0.1.18) (2026-12-18)
 
 
