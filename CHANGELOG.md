@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.21](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.20...comfyui-touch-shim-v0.1.21) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#63](https://github.com/laurigates/comfyui-touch-shim/issues/63)) ([2b6b4ac](https://github.com/laurigates/comfyui-touch-shim/commit/2b6b4ac227b37a0ff3f0f6c79597a72edcf4e244))
+
 ## [0.1.20](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.19...comfyui-touch-shim-v0.1.20) (2026-12-24)
 
 
