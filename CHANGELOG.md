@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.22](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.21...comfyui-touch-shim-v0.1.22) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#37](https://github.com/laurigates/comfyui-touch-shim/issues/37)) ([1c32593](https://github.com/laurigates/comfyui-touch-shim/commit/1c3259313d6da321a04b8dbd4cf069f4c0d82e92))
+
 ## [0.1.21](https://github.com/laurigates/comfyui-touch-shim/compare/comfyui-touch-shim-v0.1.20...comfyui-touch-shim-v0.1.21) (2026-12-26)
 
 
